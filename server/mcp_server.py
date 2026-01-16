@@ -14,5 +14,5 @@ arxiv_tool.register(mcp)
 math_tool.register(mcp)
 wiki_tool.register(mcp)
 
-# ✅ MCP v1.25 exposes SSE ASGI app like this
+# exposes SSE ASGI app like this
 app = mcp.sse_app()
