@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/husenbasha443-mcp-server01-badge.png)](https://mseep.ai/app/husenbasha443-mcp-server01)
+
 # 🤖 MCP Agentic AI (MCP v1.25 + Streamlit)
 
 This project demonstrates a **Model Context Protocol (MCP)** based **Agentic AI system** using:
